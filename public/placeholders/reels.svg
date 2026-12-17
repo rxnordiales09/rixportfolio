@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+<defs>
+<radialGradient id="g-reels" cx="800" cy="420" r="900" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#2F6BFF" stop-opacity=".32"/>
+<stop offset=".55" stop-color="#2F6BFF" stop-opacity=".06"/>
+<stop offset="1" stop-color="#2F6BFF" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="v-reels" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#000" stop-opacity="0"/>
+<stop offset="1" stop-color="#000" stop-opacity=".45"/>
+</linearGradient>
+<pattern id="p-reels" width="80" height="80" patternUnits="userSpaceOnUse">
+<path d="M80 0H0V80" fill="none" stroke="#FFFFFF" stroke-opacity=".03"/>
+</pattern>
+</defs>
+<rect width="1600" height="1000" fill="#0A0E18"/>
+<rect width="1600" height="1000" fill="url(#p-reels)"/>
+<rect width="1600" height="1000" fill="url(#g-reels)"/>
+<rect x="330" y="130" width="280" height="680" rx="34" fill="#111621" stroke="#FFFFFF14" stroke-width="1.5"/>
+<rect x="350" y="150" width="240" height="440" rx="22" fill="#172033" />
+<circle cx="470" cy="330" r="56" fill="#0A0E18" opacity=".6"/>
+<rect x="366" y="460" width="208" height="50" rx="10" fill="#F5F7FF" opacity=".9"/>
+<text x="470" y="494" font-size="26" font-weight="800" fill="#0A0E18" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">WAIT FOR IT</text>
+<rect x="370" y="650" width="140" height="14" rx="7" fill="#8B96B3" />
+<rect x="370" y="678" width="90" height="12" rx="6" fill="#626D87" />
+<circle cx="570" cy="650" r="12" fill="#626D87"/><circle cx="570" cy="690" r="12" fill="#626D87"/><circle cx="570" cy="730" r="12" fill="#626D87"/>
+<rect x="660" y="70" width="280" height="800" rx="34" fill="#111621" stroke="#2F6BFF" stroke-width="3"/>
+<rect x="680" y="90" width="240" height="560" rx="22" fill="#172033" />
+<circle cx="800" cy="270" r="56" fill="#0A0E18" opacity=".6"/>
+<rect x="696" y="480" width="208" height="50" rx="10" fill="#2F6BFF" />
+<text x="800" y="514" font-size="26" font-weight="800" fill="#F5F7FF" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">THE HOOK</text>
+<rect x="700" y="710" width="140" height="14" rx="7" fill="#8B96B3" />
+<rect x="700" y="738" width="90" height="12" rx="6" fill="#626D87" />
+<circle cx="900" cy="700" r="12" fill="#626D87"/><circle cx="900" cy="740" r="12" fill="#626D87"/><circle cx="900" cy="780" r="12" fill="#626D87"/>
+<rect x="990" y="130" width="280" height="680" rx="34" fill="#111621" stroke="#FFFFFF14" stroke-width="1.5"/>
+<rect x="1010" y="150" width="240" height="440" rx="22" fill="#172033" />
+<circle cx="1130" cy="330" r="56" fill="#0A0E18" opacity=".6"/>
+<rect x="1026" y="460" width="208" height="50" rx="10" fill="#F5F7FF" opacity=".9"/>
+<text x="1130" y="494" font-size="26" font-weight="800" fill="#0A0E18" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">SAVE THIS</text>
+<rect x="1030" y="650" width="140" height="14" rx="7" fill="#8B96B3" />
+<rect x="1030" y="678" width="90" height="12" rx="6" fill="#626D87" />
+<circle cx="1230" cy="650" r="12" fill="#626D87"/><circle cx="1230" cy="690" r="12" fill="#626D87"/><circle cx="1230" cy="730" r="12" fill="#626D87"/>
+<rect width="1600" height="1000" fill="url(#v-reels)"/>
+</svg>

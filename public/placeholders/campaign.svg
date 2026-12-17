@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+<defs>
+<radialGradient id="g-campaign" cx="800" cy="500" r="900" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#2F6BFF" stop-opacity=".32"/>
+<stop offset=".55" stop-color="#2F6BFF" stop-opacity=".06"/>
+<stop offset="1" stop-color="#2F6BFF" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="v-campaign" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#000" stop-opacity="0"/>
+<stop offset="1" stop-color="#000" stop-opacity=".45"/>
+</linearGradient>
+<pattern id="p-campaign" width="80" height="80" patternUnits="userSpaceOnUse">
+<path d="M80 0H0V80" fill="none" stroke="#FFFFFF" stroke-opacity=".03"/>
+</pattern>
+</defs>
+<rect width="1600" height="1000" fill="#0A0E18"/>
+<rect width="1600" height="1000" fill="url(#p-campaign)"/>
+<rect width="1600" height="1000" fill="url(#g-campaign)"/>
+<rect x="100" y="110" width="560" height="560" rx="22" fill="#111621" stroke="#FFFFFF14" stroke-width="1.5"/>
+<circle cx="380" cy="340" r="160" fill="#2F6BFF" opacity=".9"/>
+<text x="140" y="610" font-size="54" font-weight="800" fill="#F5F7FF" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" letter-spacing="-2">SEASON SALE</text>
+<rect x="700" y="110" width="330" height="780" rx="22" fill="#172033" stroke="#2F6BFF" stroke-width="3"/>
+<rect x="740" y="160" width="250" height="360" rx="16" fill="#111621" />
+<text x="740" y="620" font-size="60" font-weight="800" fill="#F5F7FF" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" letter-spacing="-2">UP TO</text>
+<text x="740" y="700" font-size="96" font-weight="800" fill="#4D82FF" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" letter-spacing="-4">40%</text>
+<rect x="740" y="790" width="250" height="60" rx="30" fill="#F5F7FF" />
+<text x="865" y="830" font-size="24" font-weight="700" fill="#0A0E18" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle" letter-spacing="2">SHOP NOW</text>
+<rect x="1070" y="110" width="430" height="250" rx="22" fill="#111621" stroke="#FFFFFF14" stroke-width="1.5"/>
+<text x="1110" y="220" font-size="44" font-weight="800" fill="#F5F7FF" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" letter-spacing="-1.5">Limited drop</text>
+<rect x="1110" y="260" width="170" height="16" rx="8" fill="#626D87" />
+<rect x="1070" y="400" width="430" height="490" rx="22" fill="#111621" stroke="#FFFFFF14" stroke-width="1.5"/>
+<rect x="1110" y="440" width="160" height="180" rx="14" fill="#172033" /><rect x="1300" y="440" width="160" height="180" rx="14" fill="#172033" /><rect x="1110" y="650" width="160" height="180" rx="14" fill="#172033" /><rect x="1300" y="650" width="160" height="180" rx="14" fill="#2F6BFF" />
+<rect x="100" y="710" width="560" height="180" rx="22" fill="#111621" stroke="#FFFFFF14" stroke-width="1.5"/>
+<circle cx="170" cy="800" r="36" fill="#F5F7FF"/><circle cx="275" cy="800" r="36" fill="#2F6BFF"/><circle cx="380" cy="800" r="36" fill="#4D82FF"/><circle cx="485" cy="800" r="36" fill="#172033"/><circle cx="590" cy="800" r="36" fill="#626D87"/>
+<rect width="1600" height="1000" fill="url(#v-campaign)"/>
+</svg>

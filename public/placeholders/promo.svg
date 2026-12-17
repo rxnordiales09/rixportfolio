@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+<defs>
+<radialGradient id="g-promo" cx="620" cy="360" r="900" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#2F6BFF" stop-opacity=".32"/>
+<stop offset=".55" stop-color="#2F6BFF" stop-opacity=".06"/>
+<stop offset="1" stop-color="#2F6BFF" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="v-promo" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#000" stop-opacity="0"/>
+<stop offset="1" stop-color="#000" stop-opacity=".45"/>
+</linearGradient>
+<pattern id="p-promo" width="80" height="80" patternUnits="userSpaceOnUse">
+<path d="M80 0H0V80" fill="none" stroke="#FFFFFF" stroke-opacity=".03"/>
+</pattern>
+</defs>
+<rect width="1600" height="1000" fill="#0A0E18"/>
+<rect width="1600" height="1000" fill="url(#p-promo)"/>
+<rect width="1600" height="1000" fill="url(#g-promo)"/>
+<rect x="100" y="120" width="332" height="520" rx="20" fill="#111621" stroke="#FFFFFF14" stroke-width="1"/><rect x="456" y="120" width="332" height="520" rx="20" fill="#172033" stroke="#2F6BFF" stroke-width="3"/><rect x="812" y="120" width="332" height="520" rx="20" fill="#111621" stroke="#FFFFFF14" stroke-width="1"/><rect x="1168" y="120" width="332" height="520" rx="20" fill="#111621" stroke="#FFFFFF14" stroke-width="1"/>
+<rect x="210" y="250" width="110" height="260" rx="55" fill="#172033" />
+<circle cx="622" cy="330" r="92" fill="#2F6BFF" opacity=".9"/>
+<rect x="546" y="450" width="152" height="20" rx="10" fill="#F5F7FF" opacity=".85"/>
+<rect x="576" y="490" width="92" height="14" rx="7" fill="#8B96B3" />
+<path d="M880 520 L1000 260 L1120 520Z" fill="#172033"/>
+<rect x="1250" y="230" width="240" height="240" rx="120" fill="none" stroke="#626D87" stroke-width="3"/>
+<text x="100" y="760" font-size="96" font-weight="800" fill="#F5F7FF" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" letter-spacing="-4">Launch Film</text>
+<text x="100" y="830" font-size="30" font-weight="500" fill="#8B96B3" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" >45s  ·  Paid social  ·  16:9 / 9:16 / 1:1</text>
+<text x="1500" y="830" font-size="26" font-weight="600" fill="#4D82FF" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="end" letter-spacing="3">00:00:45:00</text>
+<rect width="1600" height="1000" fill="url(#v-promo)"/>
+</svg>

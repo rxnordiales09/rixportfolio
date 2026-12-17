@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+<defs>
+<radialGradient id="g-thumbnails" cx="460" cy="300" r="900" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#2F6BFF" stop-opacity=".32"/>
+<stop offset=".55" stop-color="#2F6BFF" stop-opacity=".06"/>
+<stop offset="1" stop-color="#2F6BFF" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="v-thumbnails" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#000" stop-opacity="0"/>
+<stop offset="1" stop-color="#000" stop-opacity=".45"/>
+</linearGradient>
+<pattern id="p-thumbnails" width="80" height="80" patternUnits="userSpaceOnUse">
+<path d="M80 0H0V80" fill="none" stroke="#FFFFFF" stroke-opacity=".03"/>
+</pattern>
+</defs>
+<rect width="1600" height="1000" fill="#0A0E18"/>
+<rect width="1600" height="1000" fill="url(#p-thumbnails)"/>
+<rect width="1600" height="1000" fill="url(#g-thumbnails)"/>
+<rect x="100" y="110" width="680" height="380" rx="22" fill="#172033" stroke="#2F6BFF" stroke-width="3"/>
+<circle cx="620" cy="310" r="120" fill="#0A0E18"/>
+<text x="144" y="260" font-size="76" font-weight="800" fill="#F5F7FF" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" letter-spacing="-3">I TRIED</text>
+<text x="144" y="344" font-size="76" font-weight="800" fill="#4D82FF" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" letter-spacing="-3">IT ALL</text>
+<rect x="660" y="432" width="88" height="34" rx="8" fill="#000000" opacity=".6"/>
+<text x="704" y="456" font-size="20" font-weight="700" fill="#F5F7FF" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">12:04</text>
+<rect x="820" y="110" width="680" height="380" rx="22" fill="#111621" stroke="#FFFFFF14" stroke-width="1.5"/>
+<circle cx="1340" cy="310" r="100" fill="#172033"/>
+<text x="864" y="260" font-size="76" font-weight="800" fill="#F5F7FF" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" letter-spacing="-3">10X</text>
+<text x="864" y="344" font-size="76" font-weight="800" fill="#8B96B3" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" letter-spacing="-3">FASTER</text>
+<rect x="1380" y="432" width="88" height="34" rx="8" fill="#000000" opacity=".6"/>
+<text x="1424" y="456" font-size="20" font-weight="700" fill="#F5F7FF" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">8:31</text>
+<rect x="100" y="530" width="680" height="380" rx="22" fill="#111621" stroke="#FFFFFF14" stroke-width="1.5"/>
+<circle cx="620" cy="730" r="110" fill="#0A0E18"/>
+<text x="144" y="680" font-size="76" font-weight="800" fill="#F5F7FF" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" letter-spacing="-3">DON'T</text>
+<text x="144" y="764" font-size="76" font-weight="800" fill="#8B96B3" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" letter-spacing="-3">DO THIS</text>
+<rect x="660" y="852" width="88" height="34" rx="8" fill="#000000" opacity=".6"/>
+<text x="704" y="876" font-size="20" font-weight="700" fill="#F5F7FF" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">15:47</text>
+<rect x="820" y="530" width="680" height="380" rx="22" fill="#111621" stroke="#FFFFFF14" stroke-width="1.5"/>
+<circle cx="1340" cy="730" r="90" fill="#172033"/>
+<text x="864" y="680" font-size="76" font-weight="800" fill="#F5F7FF" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" letter-spacing="-3">NEW</text>
+<text x="864" y="764" font-size="76" font-weight="800" fill="#8B96B3" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" letter-spacing="-3">SETUP</text>
+<rect x="1380" y="852" width="88" height="34" rx="8" fill="#000000" opacity=".6"/>
+<text x="1424" y="876" font-size="20" font-weight="700" fill="#F5F7FF" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">6:12</text>
+<rect width="1600" height="1000" fill="url(#v-thumbnails)"/>
+</svg>

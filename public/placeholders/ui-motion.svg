@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+<defs>
+<radialGradient id="g-ui-motion" cx="900" cy="400" r="900" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#2F6BFF" stop-opacity=".32"/>
+<stop offset=".55" stop-color="#2F6BFF" stop-opacity=".06"/>
+<stop offset="1" stop-color="#2F6BFF" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="v-ui-motion" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#000" stop-opacity="0"/>
+<stop offset="1" stop-color="#000" stop-opacity=".45"/>
+</linearGradient>
+<pattern id="p-ui-motion" width="80" height="80" patternUnits="userSpaceOnUse">
+<path d="M80 0H0V80" fill="none" stroke="#FFFFFF" stroke-opacity=".03"/>
+</pattern>
+</defs>
+<rect width="1600" height="1000" fill="#0A0E18"/>
+<rect width="1600" height="1000" fill="url(#p-ui-motion)"/>
+<rect width="1600" height="1000" fill="url(#g-ui-motion)"/>
+<rect x="260" y="110" width="1080" height="720" rx="26" fill="#111621" stroke="#FFFFFF14" stroke-width="1.5"/>
+<circle cx="310" cy="160" r="8" fill="#626D87"/><circle cx="340" cy="160" r="8" fill="#626D87"/><circle cx="370" cy="160" r="8" fill="#626D87"/>
+<rect x="300" y="210" width="260" height="580" rx="16" fill="#172033" />
+<rect x="330" y="250" width="170" height="36" rx="10" fill="#111621" /><rect x="330" y="320" width="200" height="36" rx="10" fill="#2F6BFF" /><rect x="330" y="390" width="170" height="36" rx="10" fill="#111621" /><rect x="330" y="460" width="170" height="36" rx="10" fill="#111621" /><rect x="330" y="530" width="170" height="36" rx="10" fill="#111621" />
+<rect x="600" y="210" width="700" height="250" rx="16" fill="#172033" />
+<path d="M640 410 L760 350 L860 380 L980 290 L1100 320 L1260 250" fill="none" stroke="#4D82FF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="600" y="500" width="340" height="290" rx="16" fill="#172033" />
+<rect x="960" y="500" width="340" height="290" rx="16" fill="#172033" stroke="#2F6BFF" stroke-width="3"/>
+<text x="640" y="590" font-size="64" font-weight="800" fill="#F5F7FF" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" letter-spacing="-2">+38%</text>
+<rect x="640" y="630" width="180" height="14" rx="7" fill="#626D87" />
+<rect x="1000" y="560" width="220" height="22" rx="11" fill="#F5F7FF" opacity=".85"/>
+<rect x="1000" y="606" width="150" height="16" rx="8" fill="#626D87" />
+<rect x="1000" y="700" width="140" height="52" rx="26" fill="#2F6BFF" />
+<path d="M1340 900 C1260 860 1180 800 1120 740" fill="none" stroke="#8B96B3" stroke-width="3" stroke-dasharray="3 12" stroke-linecap="round"/>
+<path d="M1100 716 l0 64 l18 -18 l14 30 l12 -6 l-14 -29 l26 -2z" fill="#F5F7FF"/>
+<rect width="1600" height="1000" fill="url(#v-ui-motion)"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+<defs>
+<radialGradient id="g-kinetic" cx="500" cy="700" r="900" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#2F6BFF" stop-opacity=".32"/>
+<stop offset=".55" stop-color="#2F6BFF" stop-opacity=".06"/>
+<stop offset="1" stop-color="#2F6BFF" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="v-kinetic" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#000" stop-opacity="0"/>
+<stop offset="1" stop-color="#000" stop-opacity=".45"/>
+</linearGradient>
+<pattern id="p-kinetic" width="80" height="80" patternUnits="userSpaceOnUse">
+<path d="M80 0H0V80" fill="none" stroke="#FFFFFF" stroke-opacity=".03"/>
+</pattern>
+</defs>
+<rect width="1600" height="1000" fill="#0A0E18"/>
+<rect width="1600" height="1000" fill="url(#p-kinetic)"/>
+<rect width="1600" height="1000" fill="url(#g-kinetic)"/>
+<text x="110" y="330" font-size="230" font-weight="800" fill="#F5F7FF" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" letter-spacing="-12">MOVE</text>
+<text x="110" y="560" font-size="230" font-weight="800" fill="none" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" letter-spacing="-12" stroke="#626D87" stroke-width="3">WITH</text>
+<text x="110" y="790" font-size="230" font-weight="800" fill="#4D82FF" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" letter-spacing="-12">INTENT.</text>
+<line x1="1150" y1="250" x2="1500" y2="250" stroke="#626D87" stroke-width="3" stroke-linecap="round" opacity="1"/><line x1="1168" y1="360" x2="1500" y2="360" stroke="#626D87" stroke-width="3" stroke-linecap="round" opacity="0.88"/><line x1="1186" y1="470" x2="1500" y2="470" stroke="#2F6BFF" stroke-width="6" stroke-linecap="round" opacity="0.76"/><line x1="1204" y1="580" x2="1500" y2="580" stroke="#626D87" stroke-width="3" stroke-linecap="round" opacity="0.64"/><line x1="1222" y1="690" x2="1500" y2="690" stroke="#626D87" stroke-width="3" stroke-linecap="round" opacity="0.52"/>
+<path d="M1180 820 C1260 700 1360 900 1480 760" fill="none" stroke="#4D82FF" stroke-width="4" stroke-dasharray="2 14" stroke-linecap="round"/>
+<rect x="1170" y="810" width="20" height="20" rx="4" fill="#F5F7FF" transform="rotate(45 1180 820)"/><rect x="1320" y="830" width="20" height="20" rx="4" fill="#F5F7FF" transform="rotate(45 1330 840)"/><rect x="1470" y="750" width="20" height="20" rx="4" fill="#F5F7FF" transform="rotate(45 1480 760)"/>
+<rect width="1600" height="1000" fill="url(#v-kinetic)"/>
+</svg>
